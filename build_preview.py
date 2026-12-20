@@ -13,6 +13,10 @@ def inline_imgs(s):
         return 'src="%s" data-k="%s"' % (PH, path)
     return re.sub(r'src="((?:\.\./)*)(img/[^"]+)"', rep, s)
 
+def to_full(s):
+    s = re.sub(r' data-full="[^"]*"', '', s)
+    return s.replace('img/t/', 'img/')
+
 def fix_links(s):
     s = re.sub(r'href="[^"]*"((?:(?!>)[^>])*?) data-pv="([^"]+)"', r'href="#\2"\1 data-pv="\2"', s)
     return re.sub(r'href="(?:\.\./)*(?:en/)?#', 'href="#', s)
@@ -23,7 +27,7 @@ for lang in ("fr", "en"):
     root = "../" if lang == "en" else ""
     croot = "../../../" if lang == "en" else "../../"
     pre = "en-" if lang == "en" else ""
-    views = {pre + "home": B.home_main(lang, site, projects, gallery, root)}
+    views = {pre + "home": to_full(B.home_main(lang, site, projects, gallery, root))}
     for i, p in enumerate(projects):
         views[pre + p["slug"]] = B.case_main(lang, projects, i, croot)
     body = ""
@@ -37,7 +41,9 @@ for lang in ("fr", "en"):
     hid = "" if lang == "fr" else " hidden"
     langs += '<div class="lang" id="L-%s" lang="%s"%s>%s%s<main id="main-%s">\n%s</main>\n%s</div>\n' % (lang, lang, hid, skip, hdr, lang, body, ftr)
 
-css = open("assets/css/style.css", encoding="utf-8").read() + """
+css = open("assets/css/style.css", encoding="utf-8").read()
+css = re.sub(r"url\(\.\./fonts/([^)]+)\)", lambda m: "url(data:font/woff2;base64,%s)" % base64.b64encode(open("assets/fonts/" + m.group(1), "rb").read()).decode(), css)
+css += """
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
 html{scroll-padding-top:calc(5rem + env(safe-area-inset-top,0px))}
 header.top{top:env(safe-area-inset-top,0px)}
@@ -79,8 +85,6 @@ out = """<!DOCTYPE html>
 <title>Adrien Julien, Graphic &amp; Visual Designer (aperçu FR/EN)</title>
 <meta name="claude:search" content="%s">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 <style>%s</style></head><body>
 %s<script>%s%s</script></body></html>""" % (meta, css, langs, js, route)
 os.makedirs("preview", exist_ok=True)

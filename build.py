@@ -53,6 +53,28 @@ GCAT = GAL_EN["cats"]
 UI["en"]["cat"] = lambda c: GCAT.get(c, c)
 
 
+def thumb(path):
+    """miniature légère (img/t/...) pour la galerie et les cartes ; l'image complète n'est chargée qu'à l'agrandissement"""
+    return "img/t/" + os.path.basename(path)
+
+
+def make_thumbs(width=560):
+    try:
+        from PIL import Image
+    except ImportError:
+        return
+    os.makedirs("img/t", exist_ok=True)
+    paths = [g["src"] for g in GAL_FR] + [p["cover"] for p in PROJ_FR]
+    for p in paths:
+        dst = thumb(p)
+        if os.path.exists(dst) or not os.path.exists(p):
+            continue
+        im = Image.open(p).convert("RGB")
+        if im.width > width:
+            im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+        im.save(dst, "WEBP", quality=78, method=6)
+
+
 def load(lang):
     if lang == "fr":
         gal = [g for g in GAL_FR if not g.get("hidden") and not g.get("removed")]
@@ -119,9 +141,8 @@ def head(lang, title, desc, kind, slug, root, og="og.jpg", extra=""):
 <meta name="theme-color" content="#17191d">
 <link rel="icon" type="image/png" sizes="32x32" href="{root}favicon-32.png">
 <link rel="apple-touch-icon" href="{root}favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="{root}assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{root}assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{root}assets/css/style.css">
 {extra}
 </head>
@@ -170,7 +191,7 @@ def home_main(lang, site, projects, gallery, root):
         pv = ("en-" if lang == "en" else "") + p["slug"]
         href = root + paths(lang, "case", p["slug"])
         cards += f"""<a class="card reveal" href="{href}" data-pv="{pv}">
-<div class="media"><img src="{root}{p['cover']}" alt="{E(p['cover_alt'])}" width="{p['cover_w']}" height="{p['cover_h']}" loading="lazy"></div>
+<div class="media"><img src="{root}{thumb(p['cover'])}" alt="{E(p['cover_alt'])}" width="{p['cover_w']}" height="{p['cover_h']}" loading="lazy"></div>
 <div class="body"><span class="chip">{E(p['discipline'])}</span>
 <h3>{E(p['name'])}</h3><p class="muted">{E(p['summary'])}</p>
 <span class="more">{u['more']}</span></div></a>
@@ -185,7 +206,7 @@ def home_main(lang, site, projects, gallery, root):
     for g in gallery:
         tag = f' <span class="chip">· {E(g["tag"])}</span>' if g.get("tag") else ""
         figs += f"""<figure data-cat="{E(g['cat'])}" data-title="{E(g['title'])}">
-<button type="button" class="thumb" aria-label="{u['enlarge']}{E(g['title'])}"><img src="{root}{g['src']}" alt="{E(g['alt'])}" width="{g['w']}" height="{g['h']}" loading="lazy"></button>
+<button type="button" class="thumb" aria-label="{u['enlarge']}{E(g['title'])}"><img src="{root}{thumb(g['src'])}" data-full="{root}{g['src']}" alt="{E(g['alt'])}" width="{g['w']}" height="{g['h']}" loading="lazy"></button>
 <figcaption><b>{E(g['title'])}</b>{tag}</figcaption></figure>
 """
     exp = "".join(f'<article class="reveal"><h3>{E(x["title"])}</h3><p>{E(x["text"])}</p><p><strong>{u["work"]}</strong> {E(", ".join(x["projects"]))}</p></article>\n' for x in site["expertises"])
@@ -308,6 +329,7 @@ def write(path, content):
 
 
 def main():
+    make_thumbs()
     urls = []
     for lang in ("fr", "en"):
         site, projects, gallery = load(lang)
