@@ -1,10 +1,14 @@
 /* Portfolio Adrien Julien : JavaScript léger, sans dépendance. Chaque langue a son propre menu et sa propre galerie. */
 (function () {
   'use strict';
-  document.documentElement.classList.add('js');
+  /* Tolérant aux vieux navigateurs : le contenu reste visible même si une partie du script échoue */
+  var each = function (list, fn) { Array.prototype.forEach.call(list || [], fn); };
+  var safe = function (fn) { try { fn(); } catch (e) { /* on continue */ } };
+  if ('IntersectionObserver' in window) document.documentElement.classList.add('js');
+  setTimeout(function () { each(document.querySelectorAll('.reveal'), function (el) { el.classList.add('in'); }); }, 2500);
 
   /* Menu mobile (un par en-tête) */
-  document.querySelectorAll('header.top').forEach(function (hd) {
+  safe(function(){ each(document.querySelectorAll('header.top'), function (hd) {
     var btn = hd.querySelector('.menu-btn'), nav = hd.querySelector('.mainnav');
     if (!btn || !nav) return;
     function close() { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
@@ -14,17 +18,17 @@
     });
     nav.addEventListener('click', function (e) { if (e.target.tagName === 'A') close(); });
     hd.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { close(); btn.focus(); } });
-  });
+  }); });
 
   /* Galerie : filtres + visionneuse (une instance par langue) */
-  document.querySelectorAll('[data-gallery]').forEach(function (g) {
+  safe(function(){ each(document.querySelectorAll('[data-gallery]'), function (g) {
     var figs = Array.prototype.slice.call(g.querySelectorAll('.gallery figure'));
     var filters = g.querySelectorAll('.filters button');
     var live = g.querySelector('.filter-status');
     var tpl = { one: g.getAttribute('data-status-one'), many: g.getAttribute('data-status-many') };
-    filters.forEach(function (b) {
+    each(filters, function (b) {
       b.addEventListener('click', function () {
-        filters.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        each(filters, function (x) { x.setAttribute('aria-pressed', 'false'); });
         b.setAttribute('aria-pressed', 'true');
         var c = b.getAttribute('data-cat');
         figs.forEach(function (f) { f.hidden = !(c === 'all' || f.getAttribute('data-cat') === c); });
@@ -40,7 +44,7 @@
         var v = visible(); if (!v.length) return;
         cur = (i + v.length) % v.length;
         var t = v[cur].querySelector('button.thumb img');
-        img.src = t.src; img.alt = t.alt;
+        img.src = t.getAttribute('data-full') || t.src; img.alt = t.alt;
         cap.textContent = v[cur].getAttribute('data-title') + ' (' + (cur + 1) + '/' + v.length + ')';
       };
       figs.forEach(function (f) {
@@ -55,9 +59,9 @@
       lb.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
       lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
     } else {
-      g.querySelectorAll('button.thumb').forEach(function (b) { b.style.cursor = 'default'; });
+      each(g.querySelectorAll('button.thumb'), function (b) { b.style.cursor = 'default'; });
     }
-  });
+  }); });
 
   /* Apparition au défilement (désactivée par le CSS si mouvement réduit) */
   var items = document.querySelectorAll('.reveal');
@@ -65,6 +69,6 @@
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -8% 0px' });
-    items.forEach(function (el) { io.observe(el); });
-  } else { items.forEach(function (el) { el.classList.add('in'); }); }
+    each(items, function (el) { io.observe(el); });
+  } else { each(items, function (el) { el.classList.add('in'); }); }
 })();

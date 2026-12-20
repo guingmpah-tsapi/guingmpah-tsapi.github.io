@@ -7,3 +7,4 @@
 - `assets/css/style.css`, `assets/js/main.js` : styles et interactions (menu, filtres, visionneuse, apparition).
 - `img/` : images en WebP (originaux conservés). `docs/legacy/` : ancienne version du site.
 Branche de travail : `feature/portfolio-2027`. Aucun déploiement automatique.
+- `assets/fonts/` : Syne et Manrope hébergées localement (aucune dépendance à Google Fonts). `img/t/` : miniatures générées par `build.py`.

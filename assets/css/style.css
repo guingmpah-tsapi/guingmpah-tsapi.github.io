@@ -1,3 +1,8 @@
+@font-face{font-family:'Syne';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/syne-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Syne';font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/syne-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/manrope-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/manrope-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/manrope-latin-700-normal.woff2) format('woff2')}
 /* Adrien Julien, portfolio 2027, design system (voir docs/DESIGN_SYSTEM.md) */
 :root{
   --bg:#17191d; --bg-2:#1f2227; --line:#32363d;
@@ -14,6 +19,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--t-md)/1.65 var(--ff-body);overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
+dialog.lb:not([open]){display:none}
 a{color:inherit}
 h1,h2,h3{font-family:var(--ff-title);line-height:1.08;margin:0;font-weight:700;letter-spacing:-.01em}
 p{margin:0 0 var(--s2)}

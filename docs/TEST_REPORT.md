@@ -34,3 +34,10 @@ L'objectif de 90 n'est pas atteint. Raisons : pas de CV ni de photo, études de 
 
 ## Mise à jour du 20/12/2026
 Après ajout de 7 visuels et refonte de 2 études de cas : 12 pages sur 360 à 1920 px sans débordement, image cassée ni erreur ; axe-core : 0 violation (mobile et bureau) ; galerie de 39 visuels en FR et EN ; aperçu en un fichier testé. Lighthouse non relancé après cet ajout.
+
+## Correctif mobile (20/12/2026)
+Problème signalé : le site déployé ne s'ouvrait pas sur le téléphone d'une personne, malgré un changement de connexion.
+Cause identifiée par simulation : les polices Google étaient chargées avec une feuille de style bloquante ; si ce téléchargement est lent ou bloqué sur un réseau, la page reste blanche (testé : aucun affichage en 60 s).
+Corrections : polices Syne et Manrope hébergées dans le site (assets/fonts, 70 Ko), plus aucun appel à Google ; miniatures de 560 px pour la galerie et les cartes (img/t, 1,5 Mo au total, l'image complète ne se charge qu'à l'agrandissement) ; script tolérant aux navigateurs anciens ; visionneuse masquée si le navigateur ne gère pas <dialog>.
+Mesures après correctif : premier affichage 2,1 s sur une connexion simulée à 400 kbit/s ; contenu visible sans JavaScript et sans IntersectionObserver ; Lighthouse mobile simulé : 100 / 100 / 100 / 100, page d'accueil 343 Ko ; axe-core : 0 violation ; 12 pages sans défaut sur 5 largeurs.
+Non reproduit : le problème exact du téléphone concerné (modèle, navigateur, réseau inconnus). Si la page reste inaccessible après la mise à jour, le blocage vient probablement du réseau de cette personne vers github.io.

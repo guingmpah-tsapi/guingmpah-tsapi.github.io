@@ -4,3 +4,4 @@
 3. Vérifie l'aperçu, puis fusionne dans `main`. L'ancienne page est sauvegardée dans `docs/legacy/`.
 4. Ajouter un projet : modifier `data/projects.json` ou `data/gallery.json`, lancer `python3 build.py`, déposer les fichiers générés.
 5. Le site est bilingue : déposer aussi le dossier `en/`. Après mise en ligne, vérifier https://guingmpah-tsapi.github.io/en/ et le bouton FR/EN.
+6. Mise à jour du 20/12 : déposer les 12 pages HTML (index.html, 404.html, en/, projets/), le dossier assets/ (css, js, fonts) et le dossier img/t/. Supprimer img/22.webp (SmartEvents) du dépôt.
