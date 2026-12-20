@@ -1,0 +1,68 @@
+{
+ "phone": "675 73 39 73",
+ "whatsapp": "https://wa.me/237675733973?text=Bonjour%20Adrien%2C%20j%27ai%20vu%20votre%20portfolio.",
+ "email": "aguingmpah@gmail.com",
+ "linkedin": "https://www.linkedin.com/in/adrien-guingmpah-b63803421",
+ "facebook": "https://www.facebook.com/profile.php?id=61592543314741",
+ "about": [
+  "Je suis graphiste à Yaoundé et étudiant en infographie et Web Design à l’Institut Universitaire Siantou. Je conçois des logos, des chartes graphiques et des visuels de communication pour des marques, des entreprises et des événements.",
+  "J’ai fait un stage en marketing et communication chez Smart Services Hub, où j’ai travaillé sur la communication visuelle de SmartCamp et d’Amphimill."
+ ],
+ "expertises": [
+  {
+   "title": "Identité de marque et logos",
+   "text": "Logos et chartes graphiques, déclinés en plusieurs versions et sur plusieurs supports.",
+   "projects": [
+    "Malewa Beauty",
+    "Wira Consulting",
+    "JNB Marcos Hospitality"
+   ]
+  },
+  {
+   "title": "Campagnes digitales et réseaux sociaux",
+   "text": "Visuels pour les réseaux sociaux et campagnes d’applications.",
+   "projects": [
+    "SmartCamp",
+    "Amphimill",
+    "Mbleria"
+   ]
+  },
+  {
+   "title": "Print et événementiel",
+   "text": "Flyers, backdrops, invitations et programmes prêts pour l’impression.",
+   "projects": [
+    "Malewa Beauty (flyer et backdrop)",
+    "Stand Sanor Joy’s",
+    "Blackcraft (flyer)",
+    "Invitation de mariage",
+    "Programme d’obsèques"
+   ]
+  },
+  {
+   "title": "Signalétique et communication visuelle",
+   "text": "Supports institutionnels et signalétique pour une entreprise du numérique.",
+   "projects": [
+    "Panneau SSH Digital Solutions",
+    "Smart Services Hub"
+   ]
+  }
+ ],
+ "tools": [
+  "Adobe Photoshop",
+  "Adobe Illustrator",
+  "Adobe InDesign"
+ ],
+ "timeline": [
+  {
+   "when": "En cours",
+   "title": "Licence 2, infographie et Web Design",
+   "text": "Institut Universitaire Siantou, Yaoundé."
+  },
+  {
+   "when": "Juin à août 2026",
+   "title": "Stage en marketing et communication",
+   "text": "Smart Services Hub. Communication visuelle de SmartCamp (préparation aux concours) et d’Amphimill (vie étudiante)."
+  }
+ ],
+ "whatsapp_base": "https://wa.me/237675733973"
+}

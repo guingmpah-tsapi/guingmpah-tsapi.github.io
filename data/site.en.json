@@ -1,0 +1,57 @@
+{
+ "about": [
+  "I’m a graphic designer based in Yaoundé, studying graphic design and web design at the Institut Universitaire Siantou. I create logos, brand guidelines and communication visuals for brands, businesses and events.",
+  "I completed a marketing and communication internship at Smart Services Hub, where I worked on the visual communication of SmartCamp and Amphimill."
+ ],
+ "expertises": [
+  {
+   "title": "Brand identity and logos",
+   "text": "Logos and brand guidelines, delivered in several versions and across several media.",
+   "projects": [
+    "Malewa Beauty",
+    "Wira Consulting",
+    "JNB Marcos Hospitality"
+   ]
+  },
+  {
+   "title": "Digital campaigns and social media",
+   "text": "Social media visuals and app campaigns.",
+   "projects": [
+    "SmartCamp",
+    "Amphimill",
+    "Mbleria"
+   ]
+  },
+  {
+   "title": "Print and events",
+   "text": "Flyers, backdrops, invitations and programmes ready for print.",
+   "projects": [
+    "Malewa Beauty (flyer and backdrop)",
+    "Sanor Joy’s stand",
+    "Blackcraft (flyer)",
+    "Wedding invitation",
+    "Funeral programme"
+   ]
+  },
+  {
+   "title": "Signage and visual communication",
+   "text": "Corporate materials and signage for a digital company.",
+   "projects": [
+    "SSH Digital Solutions sign",
+    "Smart Services Hub"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "when": "Ongoing",
+   "title": "Bachelor’s degree, year 2 (Licence 2), graphic design and web design",
+   "text": "Institut Universitaire Siantou, Yaoundé."
+  },
+  {
+   "when": "June to August 2026",
+   "title": "Marketing and communication internship",
+   "text": "Smart Services Hub. Visual communication for SmartCamp (exam preparation) and Amphimill (student life)."
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guingmpah-tsapi.github.io/sitemap.xml

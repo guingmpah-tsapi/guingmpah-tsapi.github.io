@@ -1,0 +1,306 @@
+[
+ {
+  "discipline": "Brand identity · Print",
+  "summary": "Brand identity for a beauty and hair salon: a logo in four versions, a print flyer and a backdrop.",
+  "cover_alt": "Malewa Beauty flyer: logo, list of services and a make-up portrait",
+  "meta": [
+   [
+    "Client",
+    "Malewa Beauty"
+   ],
+   [
+    "Sector",
+    "Beauty and hairdressing"
+   ],
+   [
+    "Role",
+    "Brand identity and supporting materials"
+   ],
+   [
+    "Deliverables",
+    "Logo (4 versions), 2 flyers, backdrop, business card"
+   ]
+  ],
+  "intro": [
+   "Malewa Beauty is a beauty and hair salon in Nkolbisson, Yaoundé. I designed its visual identity, then two pieces to bring it to life: a print flyer and a backdrop."
+  ],
+  "sections": [
+   {
+    "title": "The logo",
+    "text": [
+     "The logo combines an afro comb with the curves of an M. It comes in four versions: black on lavender in a horizontal layout, gold on black, black on lavender in a vertical layout, and gold on white."
+    ],
+    "figures": [
+     {
+      "alt": "Malewa Beauty logo in four versions: black on lavender, gold on black, vertical black on lavender, gold on white",
+      "caption": "The logo and its four versions."
+     }
+    ]
+   },
+   {
+    "title": "The flyers and the backdrop",
+    "text": [
+     "The salon presents its services, address and contact details on a flyer in two colour versions, pink and orange, and on a backdrop showing all fourteen services with a photo for each."
+    ],
+    "figures": [
+     {
+      "alt": "Pink Malewa Beauty flyer with logo, services, address and contacts",
+      "caption": "Flyer, pink version."
+     },
+     {
+      "alt": "Orange Malewa Beauty flyer with logo, services, photos, address and contacts",
+      "caption": "Flyer, orange version."
+     },
+     {
+      "alt": "Malewa Beauty backdrop: fourteen services illustrated with photos, contacts and address",
+      "caption": "Services backdrop."
+     }
+    ]
+   },
+   {
+    "title": "The business card",
+    "text": [
+     "The business card reads on both sides: the salon’s logo, phone numbers and social media on one side, and on the other the name and title of the person who runs it, with the list of services."
+    ],
+    "figures": [
+     {
+      "alt": "Malewa Beauty business card, front: logo, phone numbers, social media and portrait",
+      "caption": "Front: logo and contacts."
+     },
+     {
+      "alt": "Malewa Beauty business card, back: manager’s name, title and list of services",
+      "caption": "Back: management and services."
+     }
+    ]
+   }
+  ],
+  "slug": "malewa-beauty"
+ },
+ {
+  "discipline": "Brand identity",
+  "summary": "Brand identity for Wira Consulting SARL: a logo in three versions, a colour palette and application mockups.",
+  "cover_alt": "Wira Consulting SARL logo, three green, white and blue triangles on a black background",
+  "meta": [
+   [
+    "Client",
+    "Wira Consulting SARL"
+   ],
+   [
+    "Role",
+    "Brand identity"
+   ],
+   [
+    "Deliverables",
+    "Logo (3 versions), palette, mockups"
+   ]
+  ],
+  "intro": [
+   "I created the visual identity of Wira Consulting SARL: a logo made of three triangles with rounded corners, in white, blue and green, with its colour palette."
+  ],
+  "sections": [
+   {
+    "title": "The logo and its palette",
+    "text": [
+     "The logo comes in a white version on black, a blue version on white and a green version on black. The palette combines a deep blue, a green and white.",
+     "The applications at the bottom of the board (poster, t-shirts, phone screen) are presentation mockups."
+    ],
+    "swatches": [
+     [
+      "Blue",
+      "#2d3372"
+     ],
+     [
+      "Green",
+      "#5fb676"
+     ],
+     [
+      "White",
+      "#ffffff"
+     ]
+    ],
+    "figures": [
+     {
+      "alt": "Wira Consulting brand board: logo, three versions, palette and applications on a poster, t-shirts and phone",
+      "caption": "Brand guidelines presentation board."
+     }
+    ]
+   }
+  ],
+  "slug": "wira-consulting"
+ },
+ {
+  "discipline": "Digital campaigns · Social media",
+  "summary": "Communication visuals for SmartCamp, Smart Services Hub’s exam preparation app.",
+  "cover_alt": "SmartCamp visual: the key to your exam success, with an app screenshot",
+  "meta": [
+   [
+    "Organisation",
+    "Smart Services Hub"
+   ],
+   [
+    "Year",
+    "2026"
+   ],
+   [
+    "Role",
+    "Visual communication"
+   ],
+   [
+    "Deliverables",
+    "8 social media visuals"
+   ]
+  ],
+  "intro": [
+   "SmartCamp is Smart Services Hub’s app for preparing competitive exams. I designed communication visuals to introduce it, announce its exams and promote its training courses."
+  ],
+  "sections": [
+   {
+    "title": "The app",
+    "text": [
+     "Three visuals present SmartCamp: a start-of-week reminder for students, the promise of support, then a presentation of the app and its features. They share the SmartCamp logo and a violet and turquoise palette."
+    ],
+    "figures": [
+     {
+      "alt": "SmartCamp “Student” visual: a tutor to save the term",
+      "caption": "Start of the week: a SmartCamp tutor."
+     },
+     {
+      "alt": "SmartCamp visual “More than a class, support”",
+      "caption": "Support, not just a class."
+     },
+     {
+      "alt": "SmartCamp visual: the key to your exam success, with app screenshot",
+      "caption": "Presenting the app and its features."
+     }
+    ]
+   },
+   {
+    "title": "The Polytech Éséka 2026 exam",
+    "text": [
+     "Three visuals accompany the exam: a notice to baccalauréat graduates with the key dates (applications until 11 August 2026, exam on 20 and 21 August 2026), a “Did you know?” hook, and the announcement of an opportunity in Éséka."
+    ],
+    "figures": [
+     {
+      "alt": "SmartCamp visual: notice to baccalauréat graduates, Polytech Éséka 2026 exam, application and exam dates",
+      "caption": "Notice to graduates and key dates."
+     },
+     {
+      "alt": "SmartCamp visual “Did you know?” about the Polytechnique entrance exam",
+      "caption": "“Did you know?” hook."
+     },
+     {
+      "alt": "SmartCamp visual: announcement of an opportunity in Éséka on 20 and 21 August 2026",
+      "caption": "Announcing an opportunity in Éséka."
+     }
+    ]
+   },
+   {
+    "title": "The training courses",
+    "text": [
+     "Two visuals present training courses under the SmartCamp brand: English interview preparation, and a special course in English, office software, AI and automation, online and in person."
+    ],
+    "figures": [
+     {
+      "alt": "SmartCamp visual: training to succeed in an English-language interview",
+      "caption": "English interview preparation."
+     },
+     {
+      "alt": "SmartCamp visual: special online and in-person training course",
+      "caption": "Special training course."
+     }
+    ]
+   }
+  ],
+  "slug": "smartcamp"
+ },
+ {
+  "discipline": "Digital campaigns · Social media",
+  "summary": "Communication visuals for Amphimill, Smart Services Hub’s student life app.",
+  "cover_alt": "Amphimill visual: unlock your future, with the modules Amphijob, Amphiguide, Amphischool and Amphicareer",
+  "meta": [
+   [
+    "Organisation",
+    "Smart Services Hub"
+   ],
+   [
+    "Context",
+    "Marketing and communication internship"
+   ],
+   [
+    "Year",
+    "2026"
+   ],
+   [
+    "Role",
+    "Visual communication"
+   ],
+   [
+    "Deliverables",
+    "3 social media visuals"
+   ]
+  ],
+  "intro": [
+   "Amphimill is Smart Services Hub’s student life app. I designed visuals to present its modules and its job board, AmphiJob."
+  ],
+  "sections": [
+   {
+    "title": "The visuals",
+    "text": [
+     "The three visuals present the app from three angles: its modules (Amphijob, Amphiguide, Amphischool, Amphicareer), its services for students, and jobs with AmphiJob."
+    ],
+    "figures": [
+     {
+      "alt": "Amphimill visual: unlock your future with the four modules and an app screenshot",
+      "caption": "The app’s modules."
+     },
+     {
+      "alt": "Amphimill visual: campus news, learning resources, community, quizzes and challenges",
+      "caption": "Services for students."
+     },
+     {
+      "alt": "AmphiJob visual: jobs are easier to find, with an app screenshot",
+      "caption": "AmphiJob: finding jobs more easily."
+     }
+    ]
+   }
+  ],
+  "slug": "amphimill"
+ },
+ {
+  "discipline": "Brand identity",
+  "summary": "Brand identity for JNB Marcos Hospitality: a monogram logo in three versions.",
+  "cover_alt": "JNB Marcos Hospitality logo, gold monogram on a navy background",
+  "meta": [
+   [
+    "Client",
+    "JNB Marcos Hospitality"
+   ],
+   [
+    "Role",
+    "Brand identity"
+   ],
+   [
+    "Deliverables",
+    "Logo in 3 versions"
+   ]
+  ],
+  "intro": [
+   "I designed the brand identity of JNB Marcos Hospitality, built around a monogram formed by the letters J, N and B."
+  ],
+  "sections": [
+   {
+    "title": "The logo",
+    "text": [
+     "The logo comes in three versions: gold on navy, black on white and white on black."
+    ],
+    "figures": [
+     {
+      "alt": "JNB Marcos Hospitality logo in three versions: gold on navy, black on white, white on black",
+      "caption": "The logo and its three versions."
+     }
+    ]
+   }
+  ],
+  "slug": "jnb-marcos-hospitality"
+ }
+]

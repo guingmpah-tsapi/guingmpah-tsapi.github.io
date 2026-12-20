@@ -1,0 +1,389 @@
+[
+ {
+  "slug": "malewa-beauty",
+  "name": "Malewa Beauty",
+  "discipline": "Identité visuelle · Print",
+  "summary": "Identité visuelle d’un salon de beauté et de coiffure : logo en quatre versions, flyer d’impression et backdrop.",
+  "cover": "img/malewa-flyer-800.webp",
+  "cover_w": 800,
+  "cover_h": 1135,
+  "cover_alt": "Flyer Malewa Beauty : logo, liste des services et portrait de maquillage",
+  "meta": [
+   [
+    "Client",
+    "Malewa Beauty"
+   ],
+   [
+    "Secteur",
+    "Beauté et coiffure"
+   ],
+   [
+    "Rôle",
+    "Charte graphique et supports"
+   ],
+   [
+    "Livrables",
+    "Logo (4 versions), 2 flyers, backdrop, carte de visite"
+   ]
+  ],
+  "intro": [
+   "Malewa Beauty est un salon de beauté et de coiffure situé à Nkolbisson, à Yaoundé. J’ai conçu son identité visuelle, puis deux supports pour la faire vivre : un flyer à imprimer et un backdrop."
+  ],
+  "sections": [
+   {
+    "title": "Le logo",
+    "text": [
+     "Le logo associe un peigne afro aux courbes d’un M. Il est décliné en quatre versions : noir sur lavande en format horizontal, doré sur noir, noir sur lavande en format vertical, et doré sur blanc."
+    ],
+    "figures": [
+     {
+      "src": "img/malewa-logo.webp",
+      "w": 1600,
+      "h": 1012,
+      "alt": "Logo Malewa Beauty en quatre versions : noir sur lavande, doré sur noir, noir sur lavande vertical, doré sur blanc",
+      "caption": "Le logo et ses quatre déclinaisons."
+     }
+    ]
+   },
+   {
+    "title": "Les flyers et le backdrop",
+    "text": [
+     "Le salon présente ses services, son adresse et ses contacts sur un flyer décliné en deux versions de couleurs, rose et orange, et sur un backdrop qui reprend les quatorze services avec une photo pour chacun."
+    ],
+    "cols": true,
+    "figures": [
+     {
+      "src": "img/malewa-flyer.webp",
+      "w": 1100,
+      "h": 1561,
+      "alt": "Flyer Malewa Beauty rose avec logo, services, adresse et contacts",
+      "caption": "Flyer, version rose."
+     },
+     {
+      "src": "img/malewa-flyer-orange.webp",
+      "w": 1100,
+      "h": 1467,
+      "alt": "Flyer Malewa Beauty orange avec logo, services, photos, adresse et contacts",
+      "caption": "Flyer, version orange."
+     },
+     {
+      "src": "img/malewa-backdrop.webp",
+      "w": 1100,
+      "h": 1467,
+      "alt": "Backdrop Malewa Beauty : quatorze services illustrés par des photos, contacts et adresse",
+      "caption": "Backdrop des services."
+     }
+    ]
+   },
+   {
+    "title": "La carte de visite",
+    "text": [
+     "La carte de visite se lit recto verso : d’un côté le logo, les téléphones et les réseaux du salon, de l’autre le nom et le titre de la personne qui le dirige, avec la liste des services."
+    ],
+    "cols": true,
+    "figures": [
+     {
+      "src": "img/malewa-carte-recto.webp",
+      "w": 1004,
+      "h": 650,
+      "alt": "Carte de visite Malewa Beauty, recto : logo, téléphones, réseaux sociaux et portrait",
+      "caption": "Recto : logo et contacts."
+     },
+     {
+      "src": "img/malewa-carte-verso.webp",
+      "w": 1004,
+      "h": 650,
+      "alt": "Carte de visite Malewa Beauty, verso : nom du dirigeant, titre et liste des services",
+      "caption": "Verso : direction et services."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "wira-consulting",
+  "name": "Wira Consulting SARL",
+  "discipline": "Identité visuelle",
+  "summary": "Identité visuelle de Wira Consulting SARL : logo en trois versions, palette de couleurs et mises en situation.",
+  "cover": "img/wira-charte-800.webp",
+  "cover_w": 800,
+  "cover_h": 1132,
+  "cover_alt": "Logo Wira Consulting SARL, trois triangles verts, blancs et bleus sur fond noir",
+  "meta": [
+   [
+    "Client",
+    "Wira Consulting SARL"
+   ],
+   [
+    "Rôle",
+    "Charte graphique"
+   ],
+   [
+    "Livrables",
+    "Logo (3 versions), palette, mises en situation"
+   ]
+  ],
+  "intro": [
+   "J’ai créé l’identité visuelle de Wira Consulting SARL : un logo fait de trois triangles aux angles arrondis, décliné en blanc, en bleu et en vert, avec sa palette de couleurs."
+  ],
+  "sections": [
+   {
+    "title": "Le logo et sa palette",
+    "text": [
+     "Le logo existe en version blanche sur noir, bleue sur blanc et verte sur noir. La palette réunit un bleu profond, un vert et le blanc.",
+     "Les mises en situation en bas de la planche (affiche, t-shirts, écran de téléphone) sont des maquettes de présentation."
+    ],
+    "swatches": [
+     [
+      "Bleu",
+      "#2d3372"
+     ],
+     [
+      "Vert",
+      "#5fb676"
+     ],
+     [
+      "Blanc",
+      "#ffffff"
+     ]
+    ],
+    "figures": [
+     {
+      "src": "img/wira-charte.webp",
+      "w": 1300,
+      "h": 1839,
+      "alt": "Planche de charte graphique Wira Consulting : logo, trois déclinaisons, palette et mises en situation sur affiche, t-shirts et téléphone",
+      "caption": "Planche de présentation de la charte graphique."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "smartcamp",
+  "name": "SmartCamp",
+  "discipline": "Campagnes digitales · Réseaux sociaux",
+  "summary": "Visuels de communication pour SmartCamp, l’application de préparation aux concours de Smart Services Hub.",
+  "cover": "img/05.webp",
+  "cover_w": 1080,
+  "cover_h": 1080,
+  "cover_alt": "Visuel SmartCamp : la clé de la réussite à votre concours, avec une capture de l’application",
+  "meta": [
+   [
+    "Organisation",
+    "Smart Services Hub"
+   ],
+   [
+    "Année",
+    "2026"
+   ],
+   [
+    "Rôle",
+    "Communication visuelle"
+   ],
+   [
+    "Livrables",
+    "8 visuels pour les réseaux sociaux"
+   ]
+  ],
+  "intro": [
+   "SmartCamp est l’application de préparation aux concours de Smart Services Hub. J’ai conçu des visuels de communication pour la présenter, annoncer ses concours et promouvoir ses formations."
+  ],
+  "sections": [
+   {
+    "title": "L’application",
+    "text": [
+     "Trois visuels présentent SmartCamp : un rappel de début de semaine pour les élèves, la promesse d’un accompagnement, puis une présentation de l’application et de ses fonctionnalités. Ils partagent le logo SmartCamp et une palette violette et turquoise."
+    ],
+    "cols": true,
+    "figures": [
+     {
+      "src": "img/03.webp",
+      "w": 960,
+      "h": 1200,
+      "alt": "Visuel SmartCamp « Élève » : un répétiteur pour sauver le trimestre",
+      "caption": "Début de semaine : un répétiteur SmartCamp."
+     },
+     {
+      "src": "img/04.webp",
+      "w": 960,
+      "h": 1200,
+      "alt": "Visuel SmartCamp « Plus qu’un cours, un accompagnement »",
+      "caption": "Un accompagnement, pas seulement un cours."
+     },
+     {
+      "src": "img/05.webp",
+      "w": 1080,
+      "h": 1080,
+      "alt": "Visuel SmartCamp : la clé de la réussite à votre concours, avec capture de l’application",
+      "caption": "Présentation de l’application et de ses fonctions."
+     }
+    ]
+   },
+   {
+    "title": "Le concours Polytech Éséka 2026",
+    "text": [
+     "Trois visuels accompagnent le concours : un avis aux bacheliers avec les dates à retenir (dépôt des dossiers jusqu’au 11 août 2026, composition les 20 et 21 août 2026), une accroche « Le savais-tu ? » et l’annonce d’une opportunité à Éséka."
+    ],
+    "cols": true,
+    "figures": [
+     {
+      "src": "img/sc-avis-bacheliers.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Visuel SmartCamp : avis aux bacheliers, concours Polytech Éséka 2026, dates de dépôt et de composition",
+      "caption": "Avis aux bacheliers et dates clés."
+     },
+     {
+      "src": "img/sc-le-savais-tu.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Visuel SmartCamp « Le savais-tu ? » sur le concours de Polytechnique",
+      "caption": "Accroche « Le savais-tu ? »."
+     },
+     {
+      "src": "img/18.webp",
+      "w": 960,
+      "h": 1200,
+      "alt": "Visuel SmartCamp : annonce d’une opportunité à Éséka les 20 et 21 août 2026",
+      "caption": "Annonce d’une opportunité à Éséka."
+     }
+    ]
+   },
+   {
+    "title": "Les formations",
+    "text": [
+     "Deux visuels présentent des formations sous la marque SmartCamp : une préparation à l’entretien en anglais, et une formation spéciale en anglais, bureautique, IA et automatisation, en ligne et en présentiel."
+    ],
+    "cols": true,
+    "figures": [
+     {
+      "src": "img/sc-entretien-anglais.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Visuel SmartCamp : formation pour réussir un entretien en anglais",
+      "caption": "Préparation à l’entretien en anglais."
+     },
+     {
+      "src": "img/sc-formation-speciale.webp",
+      "w": 1080,
+      "h": 1350,
+      "alt": "Visuel SmartCamp : formation spéciale en ligne et en présentiel",
+      "caption": "Formation spéciale."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "amphimill",
+  "name": "Amphimill",
+  "discipline": "Campagnes digitales · Réseaux sociaux",
+  "summary": "Visuels de communication pour Amphimill, l’application de vie étudiante de Smart Services Hub.",
+  "cover": "img/06.webp",
+  "cover_w": 960,
+  "cover_h": 1200,
+  "cover_alt": "Visuel Amphimill : débloque ton avenir, avec les modules Amphijob, Amphiguide, Amphischool et Amphicareer",
+  "meta": [
+   [
+    "Organisation",
+    "Smart Services Hub"
+   ],
+   [
+    "Contexte",
+    "Stage en marketing et communication"
+   ],
+   [
+    "Année",
+    "2026"
+   ],
+   [
+    "Rôle",
+    "Communication visuelle"
+   ],
+   [
+    "Livrables",
+    "3 visuels pour les réseaux sociaux"
+   ]
+  ],
+  "intro": [
+   "Amphimill est l’application de vie étudiante de Smart Services Hub. J’ai conçu des visuels pour présenter ses modules et son offre d’emploi, AmphiJob."
+  ],
+  "sections": [
+   {
+    "title": "Les visuels",
+    "text": [
+     "Les trois visuels présentent l’application sous trois angles : ses modules (Amphijob, Amphiguide, Amphischool, Amphicareer), ses services pour les étudiants, et l’emploi avec AmphiJob."
+    ],
+    "cols": true,
+    "figures": [
+     {
+      "src": "img/06.webp",
+      "w": 960,
+      "h": 1200,
+      "alt": "Visuel Amphimill : débloque ton avenir avec les quatre modules et une capture de l’application",
+      "caption": "Les modules de l’application."
+     },
+     {
+      "src": "img/07.webp",
+      "w": 1080,
+      "h": 1080,
+      "alt": "Visuel Amphimill : actualités des campus, ressources pédagogiques, communauté, quiz et défis",
+      "caption": "Les services pour les étudiants."
+     },
+     {
+      "src": "img/amphijob.webp",
+      "w": 1080,
+      "h": 1080,
+      "alt": "Visuel AmphiJob : l’emploi se trouve plus facilement, avec capture de l’application",
+      "caption": "AmphiJob : l’emploi plus facilement."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "jnb-marcos-hospitality",
+  "name": "JNB Marcos Hospitality",
+  "discipline": "Identité visuelle",
+  "summary": "Charte graphique de JNB Marcos Hospitality : un logo monogramme décliné en trois versions.",
+  "cover": "img/21.webp",
+  "cover_w": 1200,
+  "cover_h": 800,
+  "cover_alt": "Logo JNB Marcos Hospitality, monogramme doré sur fond bleu nuit",
+  "meta": [
+   [
+    "Client",
+    "JNB Marcos Hospitality"
+   ],
+   [
+    "Rôle",
+    "Charte graphique"
+   ],
+   [
+    "Livrables",
+    "Logo en 3 versions"
+   ]
+  ],
+  "intro": [
+   "J’ai conçu la charte graphique de JNB Marcos Hospitality, construite autour d’un monogramme formé des lettres J, N et B."
+  ],
+  "sections": [
+   {
+    "title": "Le logo",
+    "text": [
+     "Le logo existe en trois versions : doré sur bleu nuit, noir sur blanc et blanc sur noir."
+    ],
+    "figures": [
+     {
+      "src": "img/21.webp",
+      "w": 1200,
+      "h": 800,
+      "alt": "Logo JNB Marcos Hospitality en trois versions : doré sur bleu nuit, noir sur blanc, blanc sur noir",
+      "caption": "Le logo et ses trois déclinaisons."
+     }
+    ]
+   }
+  ]
+ }
+]

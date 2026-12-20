@@ -1,0 +1,395 @@
+[
+ {
+  "id": "01",
+  "src": "img/01.webp",
+  "title": "Bon début de semaine, mes followers",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Bon début de semaine, mes followers",
+  "review": "ancien numéro de téléphone visible"
+ },
+ {
+  "id": "02",
+  "src": "img/02.webp",
+  "title": "Bon début de semaine, AJ Graphic Designer",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Bon début de semaine, AJ Graphic Designer",
+  "review": "ancien numéro de téléphone visible"
+ },
+ {
+  "id": "03",
+  "src": "img/03.webp",
+  "title": "SmartCamp, élève",
+  "cat": "Flyers",
+  "w": 960,
+  "h": 1200,
+  "alt": "SmartCamp, élève",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "04",
+  "src": "img/04.webp",
+  "title": "SmartCamp, plus qu’un cours",
+  "cat": "Flyers",
+  "w": 960,
+  "h": 1200,
+  "alt": "SmartCamp, plus qu’un cours",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "05",
+  "src": "img/05.webp",
+  "title": "SmartCamp, la clé de la réussite",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "SmartCamp, la clé de la réussite",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "06",
+  "src": "img/06.webp",
+  "title": "Amphimill, débloque ton avenir",
+  "cat": "Flyers",
+  "w": 960,
+  "h": 1200,
+  "alt": "Amphimill, débloque ton avenir",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "07",
+  "src": "img/07.webp",
+  "title": "Amphimill, Coco vous envoie",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Amphimill, Coco vous envoie",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "08",
+  "src": "img/08.webp",
+  "title": "Smart Services Hub, solutions digitales",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Smart Services Hub, solutions digitales",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "09",
+  "src": "img/09.webp",
+  "title": "Stand Sanor Joy’s, Yafé 2026-2027",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Stand Sanor Joy’s, Yafé 2026-2027"
+ },
+ {
+  "id": "10",
+  "src": "img/10.webp",
+  "title": "Challenge 30 jours / 30 visuels",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Challenge 30 jours / 30 visuels",
+  "review": "personnage protégé (image trouvée, pas de l'auteur)",
+  "tag": "Challenge personnel"
+ },
+ {
+  "id": "11",
+  "src": "img/11.webp",
+  "title": "Je suis designer",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Je suis designer",
+  "review": "personnage protégé (image trouvée, pas de l'auteur)",
+  "tag": "Challenge personnel"
+ },
+ {
+  "id": "12",
+  "src": "img/12.webp",
+  "title": "Fête des enseignants",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Fête des enseignants",
+  "review": "ancien numéro de téléphone visible"
+ },
+ {
+  "id": "13",
+  "src": "img/13.webp",
+  "title": "Journée des services gratuits",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Journée des services gratuits",
+  "tag": "Projet personnel"
+ },
+ {
+  "id": "14",
+  "src": "img/14.webp",
+  "title": "Une bonne idée mérite un design",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Une bonne idée mérite un design",
+  "review": "ancien numéro de téléphone visible"
+ },
+ {
+  "id": "15",
+  "src": "img/15.webp",
+  "title": "Mes services",
+  "cat": "Flyers",
+  "w": 960,
+  "h": 1200,
+  "alt": "Mes services",
+  "tag": "Projet personnel"
+ },
+ {
+  "id": "16",
+  "src": "img/16.webp",
+  "title": "Coca-Cola, Taste the feeling",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Coca-Cola, Taste the feeling",
+  "tag": "Concept personnel"
+ },
+ {
+  "id": "17",
+  "src": "img/17.webp",
+  "title": "Bon mois d’octobre",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Bon mois d’octobre",
+  "review": "ancien numéro de téléphone visible"
+ },
+ {
+  "id": "18",
+  "src": "img/18.webp",
+  "title": "SmartCamp, Polytech Éséka",
+  "cat": "Flyers",
+  "w": 960,
+  "h": 1200,
+  "alt": "SmartCamp, Polytech Éséka",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "19",
+  "src": "img/19.webp",
+  "title": "Blackcraft, plomberie et services sanitaires",
+  "cat": "Flyers",
+  "w": 960,
+  "h": 1200,
+  "alt": "Blackcraft, plomberie et services sanitaires"
+ },
+ {
+  "id": "20",
+  "src": "img/20.webp",
+  "title": "Adrien Julien, identité Graphic Designer",
+  "cat": "Logos et identités",
+  "w": 1254,
+  "h": 1254,
+  "alt": "Adrien Julien, identité Graphic Designer",
+  "tag": "Projet personnel"
+ },
+ {
+  "id": "21",
+  "src": "img/21.webp",
+  "title": "JNB Marcos Hospitality",
+  "cat": "Logos et identités",
+  "w": 1200,
+  "h": 800,
+  "alt": "JNB Marcos Hospitality"
+ },
+ {
+  "id": "22",
+  "src": "img/22.webp",
+  "title": "SmartEvents",
+  "cat": "Logos et identités",
+  "w": 1200,
+  "h": 1200,
+  "alt": "SmartEvents",
+  "removed": "retiré à la demande d'Adrien (logo de lui, planche et maquettes générées par IA)"
+ },
+ {
+  "id": "23",
+  "src": "img/23.webp",
+  "title": "SmartBook",
+  "cat": "Logos et identités",
+  "w": 1200,
+  "h": 1200,
+  "alt": "SmartBook"
+ },
+ {
+  "id": "24",
+  "src": "img/24.webp",
+  "title": "Invitation de mariage",
+  "cat": "Événements",
+  "w": 1200,
+  "h": 1200,
+  "alt": "Invitation de mariage"
+ },
+ {
+  "id": "25",
+  "src": "img/25-masque.webp",
+  "title": "Affiche de soutenance de master",
+  "cat": "Événements",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Affiche de soutenance de master, données personnelles masquées",
+  "review": "données personnelles de tiers (nom, jury)"
+ },
+ {
+  "id": "26",
+  "src": "img/26.webp",
+  "title": "Programme d’obsèques, couverture et itinéraire",
+  "cat": "Événements",
+  "w": 1400,
+  "h": 989,
+  "alt": "Programme d’obsèques, couverture et itinéraire"
+ },
+ {
+  "id": "27",
+  "src": "img/27.webp",
+  "title": "Badge stagiaire, Smart Services Hub",
+  "cat": "Badges et CV",
+  "w": 845,
+  "h": 1200,
+  "alt": "Badge stagiaire, Smart Services Hub",
+  "review": "ancien numéro de téléphone visible"
+ },
+ {
+  "id": "28",
+  "src": "img/28-masque.webp",
+  "title": "CV professionnel, hôtellerie",
+  "cat": "Badges et CV",
+  "w": 848,
+  "h": 1200,
+  "alt": "CV professionnel pour l’hôtellerie, données personnelles masquées",
+  "review": "données personnelles de tiers (CV d'une autre personne)"
+ },
+ {
+  "id": "29",
+  "src": "img/29.webp",
+  "title": "Panneau SSH Digital Solutions",
+  "cat": "Signalétique",
+  "w": 1200,
+  "h": 848,
+  "alt": "Panneau SSH Digital Solutions",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "n1",
+  "src": "img/mbleria.webp",
+  "title": "Mbleria, jus naturels et croquettes",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Flyer Mbleria : produits, tarifs, bouteilles de jus de foléré, baobab et gingembre, livraison possible"
+ },
+ {
+  "id": "n2",
+  "src": "img/sanor-joys-services.webp",
+  "title": "Stand Sanor Joy’s, nos services",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Flyer du stand Sanor Joy’s avec la liste des services : poisson braisé, poulet braisé, brochettes"
+ },
+ {
+  "id": "n3",
+  "src": "img/amphijob.webp",
+  "title": "Amphimill, AmphiJob",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Visuel AmphiJob : l’emploi se trouve plus facilement, avec une capture de l’application",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "n4",
+  "src": "img/bienvenue-decembre.webp",
+  "title": "Bienvenue Décembre",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Visuel de voeux de décembre avec bonnet de Père Noël",
+  "tag": "Projet personnel",
+  "review": "fautes à corriger : « Decembre », « exellant »"
+ },
+ {
+  "id": "n5",
+  "src": "img/concert-tiakola.webp",
+  "title": "Concert Tiakola",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Affiche du concert de Tiakola le 26 décembre 2026 au Stade militaire de Yaoundé, avec les tarifs Standard, VIP et WIP"
+ },
+ {
+  "id": "n6",
+  "src": "img/quiz-adobe.webp",
+  "title": "Quiz, logiciels Adobe",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1080,
+  "alt": "Visuel de quiz : quel logiciel Adobe sert à la mise en page de documents multi-pages ?",
+  "tag": "Projet personnel"
+ },
+ {
+  "id": "n7",
+  "src": "img/soutenances-masque.webp",
+  "title": "Soutenances de master, Université de Yaoundé I",
+  "cat": "Événements",
+  "w": 1100,
+  "h": 1100,
+  "alt": "Visuel des soutenances de master professionnel, 11e promotion, noms et photos des étudiants masqués"
+ },
+ {
+  "id": "n8",
+  "src": "img/sc-avis-bacheliers.webp",
+  "title": "SmartCamp, avis aux bacheliers",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1350,
+  "alt": "Visuel SmartCamp : avis aux bacheliers, concours Polytech Éséka 2026, dépôt des dossiers le 11 août et composition les 20 et 21 août",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "n9",
+  "src": "img/sc-le-savais-tu.webp",
+  "title": "SmartCamp, le savais-tu ?",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1350,
+  "alt": "Visuel SmartCamp « Le savais-tu ? » sur le concours de Polytechnique",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "n10",
+  "src": "img/sc-entretien-anglais.webp",
+  "title": "SmartCamp, entretien en anglais",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1350,
+  "alt": "Visuel SmartCamp : formation pour réussir un entretien en anglais",
+  "tag": "Smart Services Hub"
+ },
+ {
+  "id": "n11",
+  "src": "img/sc-formation-speciale.webp",
+  "title": "SmartCamp, formation spéciale",
+  "cat": "Flyers",
+  "w": 1080,
+  "h": 1350,
+  "alt": "Visuel SmartCamp : formation spéciale en ligne et en présentiel en anglais, bureautique, IA et automatisation",
+  "tag": "Smart Services Hub"
+ }
+]
